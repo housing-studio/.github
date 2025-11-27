@@ -20,7 +20,7 @@ No guesswork, no complexity—just your first successful game, fast.
 fn myTimerTask() {
     giveItem(Material::Stone, slot=Slot::Hand)
 
-    stat player stones: int
+    stat stones: int
     stones++
 
     chat($"You have total {stones} stone blocks")
